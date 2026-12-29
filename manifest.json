@@ -1,0 +1,35 @@
+{
+  "id": "./",
+  "name": "SCIENCE HUB 安装测试",
+  "short_name": "HUB 测试",
+  "description": "仅检查安装、启动和网络耗时，不含教学功能。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#185bd8",
+  "background_color": "#f4f7fc",
+  "categories": [
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "icons/hub-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/hub-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/maskable.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "maskable"
+    }
+  ]
+}
